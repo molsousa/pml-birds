@@ -11,7 +11,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 
-df = pd.read_csv('features_audio_INSETO_normalizado.csv')
+df = pd.read_csv('features_audio_INSETO_normalizado.csv.xls')
 
 print(f"Shape do dataset: {df.shape}")
 print(f"\nDistribuição das classes:")
